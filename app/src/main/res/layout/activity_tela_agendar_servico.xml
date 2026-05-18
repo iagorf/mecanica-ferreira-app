@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_login_dark"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="26dp">
+
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginTop="24dp"
+            android:src="@android:drawable/ic_menu_agenda"
+            android:tint="@android:color/white"
+            android:alpha="0.95"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Agendar Serviço"
+            android:textColor="@android:color/white"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Solicite atendimento para seu caminhão"
+            android:textColor="#7D8597"
+            android:textSize="15sp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="28dp"/>
+
+        <EditText
+            android:id="@+id/etNomeCliente"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/bg_input_login_soft"
+            android:hint="Nome do cliente"
+            android:textColor="@android:color/white"
+            android:textColorHint="#7D8597"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"/>
+
+        <EditText
+            android:id="@+id/etModeloCaminhao"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/bg_input_login_soft"
+            android:hint="Modelo do caminhão"
+            android:textColor="@android:color/white"
+            android:textColorHint="#7D8597"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"/>
+
+        <EditText
+            android:id="@+id/etProblema"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:gravity="top"
+            android:paddingTop="16dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/bg_input_login_soft"
+            android:hint="Descreva o problema"
+            android:textColor="@android:color/white"
+            android:textColorHint="#7D8597"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"/>
+
+        <Button
+            android:id="@+id/btnSolicitarAgendamento"
+            style="@style/Widget.AppCompat.Button"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:background="@drawable/bg_button_white_soft"
+            android:backgroundTint="@null"
+            app:backgroundTint="@null"
+            android:text="Solicitar agendamento"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:textSize="16sp"/>
+
+    </LinearLayout>
+
+</ScrollView>
